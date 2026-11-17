@@ -27,7 +27,7 @@ Naša vizija je postati glavni na trgu prodaje energijskih pijač novi generacij
 | TUX Fedora | Blueberry & Lemonade | 160 mg | Fuel your innovation. |
 | TUX Cachy | Green Apple & Kiwi | 160 mg | Optimized for performance. |
 
-**Vsak okus ima verzijo z sladkorjem in brez**
+**Vsak okus ima verzijo z sladkorjem in brez.**
 Možna nabava vsako pločevinko posebaj ali pa po šest.
 
 ## Zakaj TUX?
